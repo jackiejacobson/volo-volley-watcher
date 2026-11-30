@@ -57,24 +57,9 @@
   ],
   "current": [
     {
-      "id": "04b1273e-6f7b-4b02-b7b6-e1bc257d13cf",
-      "start": "2026-12-01T02:30:00+00:00",
-      "name": "Monday 11/30 - Volleyball Pickup - Jewish Community Center of San Francisco Lower Pacific Heights 6:30PM"
-    },
-    {
-      "id": "9d5e984c-a7f0-456f-a4cf-10276fdf1a9e",
-      "start": "2026-12-01T02:30:00+00:00",
-      "name": "Monday 11/30 - Volleyball Pickup (6v6) - Telegraph Hill Community Center North Beach 6:30PM"
-    },
-    {
       "id": "a7877c62-2066-4122-830e-20870e586cfb",
       "start": "2026-12-01T03:45:00+00:00",
       "name": "Monday 11/30 - Volleyball Pickup (6v6) - Telegraph Hill Community Center North Beach 7:45PM"
-    },
-    {
-      "id": "77a97fe4-002b-4ec6-ae96-0b5744c291c4",
-      "start": "2026-12-01T04:00:00+00:00",
-      "name": "Monday 11/30 - Volleyball Pickup - Jewish Community Center of San Francisco Lower Pacific Heights 8PM"
     },
     {
       "id": "85434133-ce76-4183-89dc-bd3d0bc242b9",
@@ -85,31 +70,6 @@
       "id": "6392477b-03e7-42bf-ba21-5a5392d53d7d",
       "start": "2026-12-09T02:00:00+00:00",
       "name": "Tuesday 12/8 - Beach Volleyball - Mission Bay Park Mission Bay 6PM"
-    },
-    {
-      "id": "7c6a025b-b002-4b06-bfb8-7bbb4b5b3db2",
-      "start": "2026-12-09T03:00:00+00:00",
-      "name": "Tuesday 12/8 - Pickup Volleyball (Intermediate 6v6) - Marina Middle School Marina 7PM"
-    },
-    {
-      "id": "d8b7c31b-382b-4764-991f-ba091aef605a",
-      "start": "2026-12-09T03:30:00+00:00",
-      "name": "Tuesday 12/8 - Pickup Volleyball - Mission High School - Lower Gym - The Mission 7:30pm"
-    },
-    {
-      "id": "61b16e5d-764d-4374-b05c-7b57c7b39f63",
-      "start": "2026-12-11T04:00:00+00:00",
-      "name": "Thursday 12/10 - Pickup Volleyball (Intermediate 6v6) - Jewish Community Center of San Francisco Lower Pacific Heights 8PM"
-    },
-    {
-      "id": "cf800f51-0c51-4705-8306-0e4ed61f1d61",
-      "start": "2026-12-11T04:00:00+00:00",
-      "name": "Thursday 12/10 - Pickup Volleyball (Intermediate 6v6) - SF International HS Potrero Hill 8PM"
-    },
-    {
-      "id": "195f9d33-6dbc-4ec1-90c4-5f6e4d20e80c",
-      "start": "2026-12-11T04:30:00+00:00",
-      "name": "Thursday 12/10 - Pickup Volleyball (Intermediate 6v6) - Marina Middle School Marina 8:30PM"
     }
   ],
   "fails": 0
