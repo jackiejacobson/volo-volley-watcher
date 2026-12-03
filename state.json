@@ -57,33 +57,42 @@
     "eedd6ca9-5eb8-432f-a64e-c8f59f350ebb",
     "c9a026db-6379-41f4-a5bf-36d054ca2910",
     "f5c200f9-3682-4f75-abc5-9a02de1c7cde",
-    "28fdc51f-dd6e-4600-bf93-ff4d062c2965"
+    "28fdc51f-dd6e-4600-bf93-ff4d062c2965",
+    "326b10aa-4320-43f4-bd94-e42917f39cfe",
+    "0aaed728-afe4-4649-b732-ae135479c031",
+    "6df5f872-d2ac-4263-ac17-31d8cfc03a61",
+    "e69ea6b1-34af-4860-9b9f-a9d597b2ba3a"
   ],
   "current": [
+    {
+      "id": "6231627a-069b-4146-a508-8131389ef1f8",
+      "start": "2026-12-04T02:30:00+00:00",
+      "name": "Thursday 12/3 - Pickup Volleyball (Intermediate 6v6) - Jewish Community Center of San Francisco Lower Pacific Heights 6:30PM"
+    },
+    {
+      "id": "326b10aa-4320-43f4-bd94-e42917f39cfe",
+      "start": "2026-12-04T04:00:00+00:00",
+      "name": "Thursday 12/3 - Pickup Volleyball (Intermediate 6v6) - Jewish Community Center of San Francisco Lower Pacific Heights 8PM"
+    },
+    {
+      "id": "0aaed728-afe4-4649-b732-ae135479c031",
+      "start": "2026-12-04T04:30:00+00:00",
+      "name": "Thursday 12/3 - Volleyball Pickup - John O'Connell - Gymnasium The Mission 8:45PM"
+    },
     {
       "id": "6392477b-03e7-42bf-ba21-5a5392d53d7d",
       "start": "2026-12-09T02:00:00+00:00",
       "name": "Tuesday 12/8 - Beach Volleyball - Mission Bay Park Mission Bay 6PM"
     },
     {
-      "id": "eedd6ca9-5eb8-432f-a64e-c8f59f350ebb",
+      "id": "6df5f872-d2ac-4263-ac17-31d8cfc03a61",
       "start": "2026-12-11T02:30:00+00:00",
-      "name": "Thursday 12/10 - Pickup Volleyball (Intermediate 6v6) - Jewish Community Center of San Francisco Lower Pacific Heights 6:30PM"
+      "name": "Thursday 12/10 - Volleyball Pickup - Telegraph Hill Community Center North Beach 6:30PM"
     },
     {
-      "id": "c9a026db-6379-41f4-a5bf-36d054ca2910",
-      "start": "2026-12-11T03:00:00+00:00",
-      "name": "Thursday 12/10 - Pickup Volleyball (Intermediate 6v6) - Marina Middle School Marina 7PM"
-    },
-    {
-      "id": "f5c200f9-3682-4f75-abc5-9a02de1c7cde",
-      "start": "2026-12-12T20:15:00+00:00",
-      "name": "Saturday 12/12 - Volleyball Pickup - Telegraph Hill Community Center North Beach 12:15PM"
-    },
-    {
-      "id": "28fdc51f-dd6e-4600-bf93-ff4d062c2965",
-      "start": "2026-12-12T21:35:00+00:00",
-      "name": "Saturday 12/12 - Volleyball Pickup - Telegraph Hill Community Center North Beach 1:35PM"
+      "id": "e69ea6b1-34af-4860-9b9f-a9d597b2ba3a",
+      "start": "2026-12-11T03:45:00+00:00",
+      "name": "Thursday 12/10 - Volleyball Pickup - Telegraph Hill Community Center North Beach 7:45PM"
     }
   ],
   "fails": 0
