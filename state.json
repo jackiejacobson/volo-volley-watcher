@@ -64,7 +64,9 @@
     "e69ea6b1-34af-4860-9b9f-a9d597b2ba3a",
     "f504f228-a58c-49e1-b347-7d642b9de628",
     "67335bdd-9005-408c-8cc9-962bd6afbdfd",
-    "0c0783a9-9008-479f-b5ab-9f62d4150b8c"
+    "0c0783a9-9008-479f-b5ab-9f62d4150b8c",
+    "089023a9-b5ac-487c-81bc-40903d873a90",
+    "1ef49901-bd1d-45ed-8ebc-b7ea7f164803"
   ],
   "current": [
     {
@@ -73,9 +75,24 @@
       "name": "Saturday 12/5 - Volleyball Pickup - Telegraph Hill Community Center North Beach 12:15PM"
     },
     {
+      "id": "34934557-dc55-4468-8356-12cfdbc66571",
+      "start": "2026-12-05T21:35:00+00:00",
+      "name": "Saturday 12/5 - Volleyball Pickup - Telegraph Hill Community Center North Beach 1:35PM"
+    },
+    {
       "id": "6392477b-03e7-42bf-ba21-5a5392d53d7d",
       "start": "2026-12-09T02:00:00+00:00",
       "name": "Tuesday 12/8 - Beach Volleyball - Mission Bay Park Mission Bay 6PM"
+    },
+    {
+      "id": "089023a9-b5ac-487c-81bc-40903d873a90",
+      "start": "2026-12-16T04:30:00+00:00",
+      "name": "Tuesday 12/15 - Pickup Volleyball (Intermediate 6v6) - Marina Middle School Marina 8:30PM"
+    },
+    {
+      "id": "1ef49901-bd1d-45ed-8ebc-b7ea7f164803",
+      "start": "2026-12-16T05:00:00+00:00",
+      "name": "Tuesday 12/15 - Pickup Volleyball - Mission High School - Lower Gym - The Mission 9pm"
     }
   ],
   "fails": 0
