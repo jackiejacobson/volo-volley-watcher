@@ -85,14 +85,64 @@
   ],
   "current": [
     {
-      "id": "efbf5180-2b2e-4643-a3b0-15abc7b53c7a",
-      "start": "2026-12-10T05:00:00+00:00",
-      "name": "Wednesday 12/9 - Volleyball Pickup - Mission High School (Lower Gym) 9PM"
+      "id": "eedd6ca9-5eb8-432f-a64e-c8f59f350ebb",
+      "start": "2026-12-11T02:30:00+00:00",
+      "name": "Thursday 12/10 - Pickup Volleyball (Intermediate 6v6) - Jewish Community Center of San Francisco Lower Pacific Heights 6:30PM"
+    },
+    {
+      "id": "6df5f872-d2ac-4263-ac17-31d8cfc03a61",
+      "start": "2026-12-11T02:30:00+00:00",
+      "name": "Thursday 12/10 - Volleyball Pickup - Telegraph Hill Community Center North Beach 7PM"
+    },
+    {
+      "id": "e69ea6b1-34af-4860-9b9f-a9d597b2ba3a",
+      "start": "2026-12-11T03:45:00+00:00",
+      "name": "Thursday 12/10 - Volleyball Pickup - Telegraph Hill Community Center North Beach 8:15PM"
+    },
+    {
+      "id": "61b16e5d-764d-4374-b05c-7b57c7b39f63",
+      "start": "2026-12-11T04:00:00+00:00",
+      "name": "Thursday 12/10 - Pickup Volleyball (Intermediate 6v6) - Jewish Community Center of San Francisco Lower Pacific Heights 8PM"
+    },
+    {
+      "id": "f5c200f9-3682-4f75-abc5-9a02de1c7cde",
+      "start": "2026-12-12T20:15:00+00:00",
+      "name": "Saturday 12/12 - Volleyball Pickup - Telegraph Hill Community Center North Beach 12:15PM"
+    },
+    {
+      "id": "28fdc51f-dd6e-4600-bf93-ff4d062c2965",
+      "start": "2026-12-12T21:35:00+00:00",
+      "name": "Saturday 12/12 - Volleyball Pickup - Telegraph Hill Community Center North Beach 1:35PM"
+    },
+    {
+      "id": "67335bdd-9005-408c-8cc9-962bd6afbdfd",
+      "start": "2026-12-15T04:00:00+00:00",
+      "name": "Monday 12/14 - Pickup Volleyball (Intermediate 6v6) - Jewish Community Center of San Francisco Lower Pacific Heights 8PM"
     },
     {
       "id": "0c0fb6f7-d80a-4f21-8429-8e34fa4b13db",
       "start": "2026-12-16T02:00:00+00:00",
       "name": "Tuesday 12/15 - Beach Volleyball - Mission Bay Park Mission Bay 6PM"
+    },
+    {
+      "id": "adf5445c-e704-4918-a75d-1dc89dca0081",
+      "start": "2026-12-18T02:30:00+00:00",
+      "name": "Thursday 12/17 - Pickup Volleyball (Intermediate 6v6) - Jewish Community Center of San Francisco Lower Pacific Heights 6:30PM"
+    },
+    {
+      "id": "e29c44e5-3f55-4ba5-b583-68f9e2ac7be6",
+      "start": "2026-12-18T04:00:00+00:00",
+      "name": "Thursday 12/17 - Pickup Volleyball (Intermediate 6v6) - Jewish Community Center of San Francisco Lower Pacific Heights 8PM"
+    },
+    {
+      "id": "0dacddd8-0f48-4ecc-b833-3063fe3ea6d2",
+      "start": "2026-12-19T20:15:00+00:00",
+      "name": "Saturday 12/19 - Volleyball Pickup - Telegraph Hill Community Center North Beach 12:15PM"
+    },
+    {
+      "id": "d4173e42-67bc-4cfb-a2de-10900521f6bf",
+      "start": "2026-12-19T21:35:00+00:00",
+      "name": "Saturday 12/19 - Volleyball Pickup - Telegraph Hill Community Center North Beach 1:35PM"
     }
   ],
   "fails": 0
