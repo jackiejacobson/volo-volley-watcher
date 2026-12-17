@@ -89,11 +89,6 @@
   ],
   "current": [
     {
-      "id": "adf5445c-e704-4918-a75d-1dc89dca0081",
-      "start": "2026-12-18T02:30:00+00:00",
-      "name": "Thursday 12/17 - Pickup Volleyball (Intermediate 6v6) - Jewish Community Center of San Francisco Lower Pacific Heights 6:30PM"
-    },
-    {
       "id": "94157f6f-3972-4d17-a983-e91fc7b0aef2",
       "start": "2026-12-18T03:00:00+00:00",
       "name": "Thursday 12/17 - Pickup Volleyball (Intermediate 6v6) - Marina Middle School Marina 7PM"
@@ -102,16 +97,6 @@
       "id": "3c70599c-5728-4b7c-b9c2-6a3623946dd9",
       "start": "2026-12-18T03:45:00+00:00",
       "name": "Thursday 12/17 - Volleyball Pickup - Telegraph Hill Community Center North Beach 8:15PM"
-    },
-    {
-      "id": "e29c44e5-3f55-4ba5-b583-68f9e2ac7be6",
-      "start": "2026-12-18T04:00:00+00:00",
-      "name": "Thursday 12/17 - Pickup Volleyball (Intermediate 6v6) - Jewish Community Center of San Francisco Lower Pacific Heights 8PM"
-    },
-    {
-      "id": "00ba9996-8132-4543-a30a-0a7b53935ffd",
-      "start": "2026-12-18T04:30:00+00:00",
-      "name": "Thursday 12/17 - Pickup Volleyball (Intermediate 6v6) - Marina Middle School Marina 8:30PM"
     }
   ],
   "fails": 0
