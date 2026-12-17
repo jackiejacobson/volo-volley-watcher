@@ -89,9 +89,14 @@
   ],
   "current": [
     {
-      "id": "e1d88693-811e-4789-808c-c2d1cec58ba5",
-      "start": "2026-12-17T04:45:00+00:00",
-      "name": "Wednesday 12/16 - Volleyball Pickup - John O'Connell - Gymnasium The Mission 8:45PM"
+      "id": "3c70599c-5728-4b7c-b9c2-6a3623946dd9",
+      "start": "2026-12-18T03:45:00+00:00",
+      "name": "Thursday 12/17 - Volleyball Pickup - Telegraph Hill Community Center North Beach 8:15PM"
+    },
+    {
+      "id": "e29c44e5-3f55-4ba5-b583-68f9e2ac7be6",
+      "start": "2026-12-18T04:00:00+00:00",
+      "name": "Thursday 12/17 - Pickup Volleyball (Intermediate 6v6) - Jewish Community Center of San Francisco Lower Pacific Heights 8PM"
     }
   ],
   "fails": 0
