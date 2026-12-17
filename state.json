@@ -89,24 +89,9 @@
   ],
   "current": [
     {
-      "id": "bff08716-71a9-4bc6-88fa-a25f43ee82a4",
-      "start": "2026-12-17T02:30:00+00:00",
-      "name": "Wednesday 12/16 - Volleyball Pickup - Telegraph Hill Community Center North Beach 6:30PM"
-    },
-    {
-      "id": "d594f8fc-0f93-4dee-b754-143ae18a9e8b",
-      "start": "2026-12-17T03:45:00+00:00",
-      "name": "Wednesday 12/16 - Volleyball Pickup - Telegraph Hill Community Center North Beach 7:45PM"
-    },
-    {
       "id": "e1d88693-811e-4789-808c-c2d1cec58ba5",
       "start": "2026-12-17T04:45:00+00:00",
       "name": "Wednesday 12/16 - Volleyball Pickup - John O'Connell - Gymnasium The Mission 8:45PM"
-    },
-    {
-      "id": "3c70599c-5728-4b7c-b9c2-6a3623946dd9",
-      "start": "2026-12-18T03:45:00+00:00",
-      "name": "Thursday 12/17 - Volleyball Pickup - Telegraph Hill Community Center North Beach 8:15PM"
     }
   ],
   "fails": 0
