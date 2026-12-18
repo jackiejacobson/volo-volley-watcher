@@ -87,17 +87,6 @@
     "bff08716-71a9-4bc6-88fa-a25f43ee82a4",
     "d594f8fc-0f93-4dee-b754-143ae18a9e8b"
   ],
-  "current": [
-    {
-      "id": "94157f6f-3972-4d17-a983-e91fc7b0aef2",
-      "start": "2026-12-18T03:00:00+00:00",
-      "name": "Thursday 12/17 - Pickup Volleyball (Intermediate 6v6) - Marina Middle School Marina 7PM"
-    },
-    {
-      "id": "3c70599c-5728-4b7c-b9c2-6a3623946dd9",
-      "start": "2026-12-18T03:45:00+00:00",
-      "name": "Thursday 12/17 - Volleyball Pickup - Telegraph Hill Community Center North Beach 8:15PM"
-    }
-  ],
+  "current": [],
   "fails": 0
 }
