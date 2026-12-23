@@ -85,8 +85,21 @@
     "26cd0551-8e62-4673-87ce-7c17010659f1",
     "e1d88693-811e-4789-808c-c2d1cec58ba5",
     "bff08716-71a9-4bc6-88fa-a25f43ee82a4",
-    "d594f8fc-0f93-4dee-b754-143ae18a9e8b"
+    "d594f8fc-0f93-4dee-b754-143ae18a9e8b",
+    "273200ef-aec0-455f-a48d-98624b5cae1d",
+    "33588c01-dceb-49b5-acb1-ad7a4ae5d933"
   ],
-  "current": [],
+  "current": [
+    {
+      "id": "273200ef-aec0-455f-a48d-98624b5cae1d",
+      "start": "2027-01-02T19:00:00+00:00",
+      "name": "Saturday 1/2 - Pickup Volleyball (6v6) - Telegraph Hill Community Center 12PM"
+    },
+    {
+      "id": "33588c01-dceb-49b5-acb1-ad7a4ae5d933",
+      "start": "2027-01-02T20:30:00+00:00",
+      "name": "Saturday 1/2 - Pickup Volleyball (6v6) - Telegraph Hill Community Center 1:30PM"
+    }
+  ],
   "fails": 0
 }
