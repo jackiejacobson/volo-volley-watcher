@@ -91,17 +91,6 @@
     "058b9aa8-8eb0-43bb-a631-9bd22ad24f2a",
     "69c24603-4f77-4aa2-bc6e-2a9917361ef3"
   ],
-  "current": [
-    {
-      "id": "058b9aa8-8eb0-43bb-a631-9bd22ad24f2a",
-      "start": "2027-01-06T03:00:00+00:00",
-      "name": "Tuesday 1/5 Pickup Volleyball (6v6) - Marina Middle School Marina 7pm"
-    },
-    {
-      "id": "69c24603-4f77-4aa2-bc6e-2a9917361ef3",
-      "start": "2027-01-06T04:30:00+00:00",
-      "name": "Tuesday 1/5 Pickup Volleyball (6v6) - Marina Middle School Marina 8:30pm"
-    }
-  ],
+  "current": [],
   "fails": 0
 }
