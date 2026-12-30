@@ -89,8 +89,33 @@
     "273200ef-aec0-455f-a48d-98624b5cae1d",
     "33588c01-dceb-49b5-acb1-ad7a4ae5d933",
     "058b9aa8-8eb0-43bb-a631-9bd22ad24f2a",
-    "69c24603-4f77-4aa2-bc6e-2a9917361ef3"
+    "69c24603-4f77-4aa2-bc6e-2a9917361ef3",
+    "02ac8079-dd86-49d8-928b-ad7511848e7e",
+    "0f5c3794-9639-419c-91e6-a360b9cb6726",
+    "7c857d57-d9a2-47cc-a54c-129b56703bee",
+    "45de227e-7bd3-406a-b961-9b1988761879"
   ],
-  "current": [],
+  "current": [
+    {
+      "id": "02ac8079-dd86-49d8-928b-ad7511848e7e",
+      "start": "2027-01-05T02:30:00+00:00",
+      "name": "Monday 1/4 - Pickup Volleyball (6v6) - SF International HS 6:30PM"
+    },
+    {
+      "id": "0f5c3794-9639-419c-91e6-a360b9cb6726",
+      "start": "2027-01-05T04:00:00+00:00",
+      "name": "Monday 1/4 - Pickup Volleyball (6v6) - SF International HS 8PM"
+    },
+    {
+      "id": "7c857d57-d9a2-47cc-a54c-129b56703bee",
+      "start": "2027-01-09T19:00:00+00:00",
+      "name": "Saturday 1/9 - Pickup Volleyball (6v6) - Telegraph Hill Community Center 12PM"
+    },
+    {
+      "id": "45de227e-7bd3-406a-b961-9b1988761879",
+      "start": "2027-01-09T20:30:00+00:00",
+      "name": "Saturday 1/9 - Pickup Volleyball (6v6) - Telegraph Hill Community Center 1:30PM"
+    }
+  ],
   "fails": 0
 }
